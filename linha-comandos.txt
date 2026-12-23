@@ -1,5 +1,5 @@
 Comandos da Linha de Comandos - Lab_Inf
 
-pwd - Apresenta o caminho da diretoria atual
-ls - Lista os ficheiros e pastas da diretoria atual
-cd - Permite mudar de diretoria
+pwd - Apresenta o caminho absoluto da diretoria atual.
+ls - Lista os ficheiros e pastas da diretoria atual.
+cd - Permite mudar de diretoria.
