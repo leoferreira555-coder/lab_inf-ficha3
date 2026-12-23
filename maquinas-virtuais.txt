@@ -1,0 +1,5 @@
+Comandos de Máquinas Virtuais - Lab_Inf
+
+sudo apt update - Atualiza a lista de pacotes disponíveis.
+sudo apt install build-essential - Instala ferramentas essenciais de compilação.
+sudo reboot - Reinicia o sistema operativo.
