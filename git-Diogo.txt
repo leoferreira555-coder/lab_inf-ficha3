@@ -1,0 +1,5 @@
+git log - mostra o histórico  dos commits.
+
+git pull - traz para o computador as novidades do Github.
+
+git push - envia os commits para o Github.

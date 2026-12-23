@@ -1,0 +1,4 @@
+git status - mostra o estado.
+git add - prepara alterações.
+git commit - regista alterações.
+Mais uma linha

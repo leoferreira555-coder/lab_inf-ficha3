@@ -1,0 +1,5 @@
+Comandos Git - Vitor Oliveira
+
+git status - Mostra o estado dos ficheiros no repositorio.
+git add - Adiciona ficheiros a area de preparacao.
+git commit - Regista as alteracoes preparadas no historico.
