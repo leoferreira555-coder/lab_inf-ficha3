@@ -1,4 +1,5 @@
-Guia de comandos - Laboratórios de Informática
+Guia de comandos - Laboratórios de Informática LESI
+
 
 Elementos do grupo:
 - Leonardo Ferreira
