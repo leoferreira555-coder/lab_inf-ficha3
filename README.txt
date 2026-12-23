@@ -1,4 +1,4 @@
-Guia de comandos - Lab_Inf LESI
+Guia de comandos - Laboratórios de Informática LESI
 
 Elementos do grupo:
 - Leonardo Ferreira
